@@ -33,9 +33,7 @@ Customer-Churn-Analysis/
 │   └── SaiKet_Systems_Customer_Churn_Analysis.pbix
 │
 ├── 05_Dashboard_Outputs/
-│   ├── Page_01_Customer_Overview.png
-│   └── Page_02_Customer_Demographics.png
-│
+│   
 └── 06_Project_Documentation/
     └── Customer_Churn_Project_Report.pdf
 ```
@@ -66,3 +64,17 @@ The project uses a Telco Customer Churn dataset containing customer information,
 
 ## Acknowledgement
 This project was completed as part of my Power BI Internship at **Saiket Systems**.
+
+## Dashboard Preview
+
+### Page 1 – Customer Churn Overview
+![Customer Churn Overview](05_Dashboard_Outputs/Page_01_Customer_Overview.png)
+
+### Page 2 – Customer Demographics
+![Customer Demographics](05_Dashboard_Outputs/Page_02_Customer_Demographics.png)
+
+### Page 3 – Tenure & Charges Analysis
+![Tenure and Charges Analysis](05_Dashboard_Outputs/Page_03_Tenure_Charges_Analysis.png)
+
+### Page 4 – Churn Analysis & Service Insights
+![Churn Analysis and Service Insights](05_Dashboard_Outputs/Page_04_Churn_Service_Insights.png)
